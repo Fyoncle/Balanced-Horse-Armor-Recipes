@@ -28,3 +28,5 @@ This is a datapack that adds balanced recipes for both horse armors and the sadd
   
 You want compatibility for a mod you use? **Open a suggestion on [GitHub](https://github.com/Fyoncle/Balanced-Horse-Armor-Recipes/issues/new?template=feature_request.yml)!**
 </div>
+
+[![Kinetic Hosting](https://raw.githubusercontent.com/Fyoncle/Elysium-Days/main/kinetic_banner.png)](https://billing.kinetichosting.com/aff.php?aff=1616)
